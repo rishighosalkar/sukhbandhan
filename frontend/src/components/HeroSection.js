@@ -1,0 +1,7 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import Button from './Button';
+import VerificationBadges from './VerificationBadges';
+const HeroSection = () => {
+    return (_jsxs("section", { className: "relative min-h-screen bg-gradient-to-br from-background via-white to-blue-50 flex items-center justify-center overflow-hidden px-4 sm:px-6 lg:px-8", children: [_jsx("div", { className: "absolute top-0 right-0 w-96 h-96 bg-primary opacity-5 rounded-full -mr-48 -mt-48 blur-3xl" }), _jsx("div", { className: "absolute bottom-0 left-0 w-96 h-96 bg-secondary opacity-5 rounded-full -ml-48 -mb-48 blur-3xl" }), _jsxs("div", { className: "relative max-w-4xl mx-auto text-center", children: [_jsxs("h1", { className: "text-4xl sm:text-5xl lg:text-6xl font-bold text-text-primary mb-6 leading-tight", children: ["Find Your ", _jsx("span", { className: "text-primary", children: "Life Partner" }), " in", _jsx("br", { className: "hidden sm:block" }), " Chiplun & Khed"] }), _jsx("p", { className: "text-lg sm:text-xl text-text-secondary mb-10 max-w-2xl mx-auto leading-relaxed", children: "Trusted matrimonial platform for Konkan families. Verified profiles, secure connections, and meaningful relationships." }), _jsxs("div", { className: "flex flex-col sm:flex-row gap-4 justify-center mb-12", children: [_jsx(Button, { size: "lg", variant: "primary", children: "Register Free" }), _jsx(Button, { size: "lg", variant: "outline", children: "Browse Profiles" })] }), _jsx(VerificationBadges, {})] })] }));
+};
+export default HeroSection;

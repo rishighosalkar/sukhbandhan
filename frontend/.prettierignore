@@ -1,0 +1,22 @@
+# Ignore artifacts
+node_modules
+dist
+build
+coverage
+
+# Ignore files
+.prettierignore
+.prettierrc
+package.json
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# CSS/Tailwind
+tailwind.config.ts
+
+# HTML
+index.html
+
+# Generated files
+.vitepress
